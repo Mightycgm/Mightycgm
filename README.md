@@ -4,16 +4,17 @@
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Luau](https://img.shields.io/badge/-Luau_/_Roblox-00A2FF?style=flat-square&logo=roblox&logoColor=white)
+![Lua](https://img.shields.io/badge/-Lua_/_REFramework-2C2D72?style=flat-square&logo=lua&logoColor=white)
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
 ![Blender](https://img.shields.io/badge/-Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
 
-💡 **Ask me about:** Minecraft Modding (Forge / Fabric / NeoForge), Privacy-first Web Tools (Next.js / TypeScript), Roblox Game Engineering (Luau / Blender), Python Automation & Reverse-Engineering Tooling.
+💡 **Ask me about:** Minecraft Modding (Forge / Fabric / NeoForge), Monster Hunter Wilds Modding (REFramework / Lua), Privacy-first Web Tools (Next.js / TypeScript), Roblox Game Engineering (Luau / Blender), Python Automation & Reverse-Engineering Tooling.
 
-> Building practical tools, game mods, and interactive web apps across **Java, TypeScript, Python, and Luau**. From multi-loader Minecraft client-side mods and browser-only developer utilities to full-stack web apps and Roblox 3D/gameplay pipelines.
+> Building practical tools, game mods, and interactive web apps across **Java, TypeScript, Python, Lua, and Luau**. From multi-loader Minecraft & REFramework MHWilds mods and browser-only developer utilities to full-stack web apps and Roblox 3D/gameplay pipelines.
 
-- 🔭 Currently maintaining **Xeroc's Minecraft Mods** (1.20.1 & 1.21.1 across Forge, Fabric, and NeoForge) and building **Roblox** game systems
+- 🔭 Currently maintaining **Xeroc's Minecraft Mods** (1.20.1 & 1.21.1 across Forge, Fabric, and NeoForge), **MHWilds REFramework Mods**, and **Roblox** game systems
 - 🛠️ Passionate about **client-side / privacy-first tools** and **quality-of-life game utilities**
 - 🌐 Supporting **English & Thai (`en_us` / `th_th`)** localization in my tools and mods
 - ⚡ Fun fact: I love dissecting modpacks, reverse-engineering game mechanics, and automating repetitive workflows
@@ -34,13 +35,14 @@
 <p>
   <img src="https://img.shields.io/badge/⛏️_Minecraft_Loaders-Forge_|_Fabric_|_NeoForge-2E7D32?style=flat-square" alt="Minecraft Loaders"/>
   <img src="https://img.shields.io/badge/🧰_UtilityHub-56_Client--Side_Tools-3178C6?style=flat-square" alt="UtilityHub Tools"/>
-  <img src="https://img.shields.io/badge/📦_Public_Repos-17+-181717?style=flat-square" alt="Public Repos"/>
-  <img src="https://img.shields.io/badge/🎮_Game_Dev-Minecraft_&_Roblox-FF5722?style=flat-square" alt="Game Dev"/>
+  <img src="https://img.shields.io/badge/📦_Public_Repos-18-181717?style=flat-square" alt="Public Repos"/>
+  <img src="https://img.shields.io/badge/🎮_Game_Dev-Minecraft_·_MHWilds_·_Roblox-FF5722?style=flat-square" alt="Game Dev"/>
 </p>
 
 | Area | Highlights |
 | :--- | :--- |
 | ⛏️ **Minecraft Modding** | Multi-loader client-side mods (**Forge, Fabric, NeoForge**) for MC `1.20.1` & `1.21.1` with automated build & release pipelines |
+| ⚔️ **MHWilds Modding** | **REFramework** Lua mods for *Monster Hunter Wilds* (native game-hook mechanics, real-time skill tweaking, and in-game UIs) |
 | 🌐 **Web & Utility Apps** | **UtilityHub** — Next.js 16 + WASM client-side toolkit (56 tools: RMBG-1.4, MuPDF, Pandoc, QR, Dev Tools) hosted on GitHub Pages |
 | 🎮 **Roblox & 3D Pipeline** | Luau gameplay systems, R15 character modeling, Blender-to-Roblox animation & VFX workflows |
 | 🗺️ **Game Data & Mapping** | Interactive Elden Ring map tooling with Python coordinate calibration and boss/drop data extraction |
@@ -71,6 +73,22 @@
 <p>
   <a href="https://mightycgm.github.io/Xeroc-Utility"><img src="https://img.shields.io/badge/🌐_Live-UtilityHub-008000?style=flat-square" alt="UtilityHub live"/></a>
   <a href="https://github.com/Mightycgm/Xeroc-Utility"><img src="https://img.shields.io/badge/📦_Repo-Xeroc--Utility-181717?style=flat-square&logo=github&logoColor=white" alt="UtilityHub repo"/></a>
+</p>
+
+---
+
+### ⚔️ Xeroc's Monster Hunter Wilds Mods — REFramework Lua Suite
+
+> A collection of lightweight **REFramework** Lua mods and quality-of-life / combat mechanics tweaks for **Monster Hunter Wilds**, built with native game hooks and in-game Script Generated UIs.
+
+- **Equal Defense (`equal-defense`)**: Equalizes weapon-type damage mitigation (`Less Phys. Damage Taken` & `Less Elem. Damage Taken`) between Melee and Ranged weapons via native hooks.
+- **Xeroc's Skill Tweak (`xerocs-skill-tweak`)**: Real-time customization of Weapon & Armor skill values with dynamic `app.VariousDataManager` discovery, categorized UI, search, tooltips, and auto-save.
+- **Bow Basic Coatings (`bow-basic-coatings`)**: Unlocks Close-range, Power, and Pierce coatings for every Bow while preserving native status coatings.
+- **Element Phial Stun (`element-phial-stun`)**: Lets Charge Blade Element Phials inflict Stun (KO) and Exhaust damage while preserving elemental damage and Severing (tail cuts).
+
+<p>
+  <a href="https://github.com/Mightycgm/MHWildsMods"><img src="https://img.shields.io/badge/📦_Repo-MHWildsMods-181717?style=flat-square&logo=github&logoColor=white" alt="MHWildsMods repo"/></a>
+  <img src="https://img.shields.io/badge/🌙_Built_With-REFramework_Lua-2C2D72?style=flat-square" alt="REFramework Lua"/>
 </p>
 
 ---
@@ -113,7 +131,7 @@
     <td valign="top">
       Java (17 / 21) · Python<br>
       TypeScript · JavaScript<br>
-      Luau · HTML / CSS<br><br>
+      Lua · Luau · HTML / CSS<br><br>
       <em>Multi-paradigm across web, games & scripts</em>
     </td>
     <td valign="top">
@@ -124,8 +142,8 @@
     </td>
     <td valign="top">
       Minecraft (Forge, Fabric, NeoForge)<br>
-      Roblox Studio · Blender<br>
-      Mixin / Bytecode Modding<br><br>
+      MHWilds (REFramework Lua)<br>
+      Roblox Studio · Blender<br><br>
       <em>Client-side QoL mods & 3D workflows</em>
     </td>
     <td valign="top">
